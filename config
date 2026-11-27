@@ -1,0 +1,8 @@
+Host github.com
+	PreferredAuthentications publickey
+	IdentityFile ~/.ssh/id_rsa
+
+# Host github-another-project.com
+#	 HostName github.com
+#	 PreferredAuthentications publickey
+#	 IdentityFile ~/.ssh/id_rsa_another_project
